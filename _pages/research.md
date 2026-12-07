@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: false
 ---
 
-Currently, I work with Dr. Kelly Zhang on decision making methodology and applications motivated by healthcare. During my master's at the University of Michigan, I worked with Dr. Raed Al Kontar on Bayesian optimization with external knowledge, and before that, I worked with Dr. Ming-Chung Chang on the foundations of statistical learning.
+Currently, I work with Dr. Kelly Zhang on statistical inference for bandits and on applied problems, both motivated by healthcare. During my master's at the University of Michigan, I worked with Dr. Raed Al Kontar on Bayesian optimization with external knowledge, and before that, I worked with Dr. Ming-Chung Chang on the foundations of statistical learning.
 
 ## Bandits and reinforcement learning for healthcare
 

@@ -12,12 +12,7 @@ Before joining Imperial, I earned an MSc in Applied Statistics from the [Univers
 
 ## Research
 
-My current and recent work focuses on methods for learning and decision making from limited or distributed data, including:
-
-- reinforcement learning;
-- Bayesian optimization and bandit algorithms;
-- collaborative learning;
-- applied experimental design.
+Currently, I work with Dr. Kelly Zhang on statistical inference for bandits and on applied problems, both motivated by healthcare. During my master's at the University of Michigan, I worked with Dr. Raed Al Kontar on Bayesian optimization with external knowledge, and before that, I worked with Dr. Ming-Chung Chang on the foundations of statistical learning.
 
 [Read more about my research](/research/).
 
