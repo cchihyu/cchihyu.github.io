@@ -28,10 +28,16 @@ I work with Dr. Kelly Zhang on statistical inference for bandits and on applied 
 - **10/2026:** Passed my Early Stage Assessment at the Department of Mathematics, Imperial College London.
 - **10/2026:** Gave a talk on **Accumulated Aggregated D-optimal Designs for Estimating Main Effects in Black-Box Models** at [Institute of Statistical Science, Academia Sinica](https://www.stat.sinica.edu.tw/eng/) ([slides](/files/A2D2E_slides.pdf)).
 - **09/2026 - 10/2026:** I will be a visiting scholar at [Institute of Statistical Science, Academia Sinica](https://www.stat.sinica.edu.tw/eng/).
+
+<details markdown="1">
+<summary>Show older news</summary>
+
 - **06/2026:** I will present a poster at [the Advances in Adaptive Experimentation Workshop](https://aae-workshop.github.io/) at UCL.
 - **05/2026:** The paper **Bootstrap Aggregation for Regression Problems via Generalized Least Squares** is accepted by Statistics and Computing.
 - **09/2025:** Joined the Department of Mathematics at Imperial College London as a PhD student.
 - **12/2024:** Graduated from the University of Michigan with an MSc in Applied Statistics.
+
+</details>
 
 ## Contact
 
