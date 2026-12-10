@@ -7,7 +7,7 @@ excerpt:
 date: 2026-04-22
 venue: "arXiv preprint"
 authors: "**C.-Y. Chang** and M.-C. Chang"
-status: "arXiv preprint, 2026"
+status: "arXiv preprint · Under revision at the Journal of the American Statistical Association"
 publication_tags:
   - Statistical Learning
 paperurl: "https://arxiv.org/abs/2510.08465"
