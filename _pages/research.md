@@ -22,9 +22,10 @@ Sequential decision making is hardest at the start, when little data have been c
 
 ## Foundations of statistical learning
 
-Many machine learning tools rely on simple estimators. Bagging combines its base predictors by a simple average, and accumulated local effects (ALE) estimate the increments of a main effect by pointwise differences. Both are natural but naive, and statistics offers better tools for each. With M.-C. Chang, I replace the simple average with **generalized least squares**, which accounts for the correlation between base predictors, and the pointwise differences with a **D-optimal design**, which minimises the variance of the estimated increments.
+Many machine learning tools rely on simple estimators. Bagging combines its base predictors by a simple average, and accumulated local effects (ALE) estimate the increments of a main effect by pointwise differences. Both are natural but naive, and statistics offers better tools for each. With M.-C. Chang, I replace the simple average with **generalized least squares**, which accounts for the correlation between base predictors, and the pointwise differences with a **D-optimal design**, which minimises the variance of the estimated increments. Main effects also matter when a model is compressed: we are developing a **main-effect-preserving post-training quantization** method, so that a quantized model keeps the main effects of the original.
 
 - [Bootstrap Aggregation for Regression Problems via Generalized Least Squares](https://link.springer.com/article/10.1007/s11222-026-10893-x) (*Statistics and Computing*, 2026) · [code](https://github.com/cchihyu/GLSA)
 - [Accumulated Aggregated D-Optimal Designs for Estimating Main Effects in Black-Box Models](https://arxiv.org/abs/2510.08465) (arXiv, 2026) · [code](https://github.com/cchihyu/A2D2E) · [slides](/files/A2D2E_slides.pdf)
+- Main-Effect-Preserving Post-Training Quantization (in preparation)
 
 For the full list of papers, see [Publications](/publications/).
