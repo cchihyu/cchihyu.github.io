@@ -8,7 +8,7 @@ redirect_from:
 ---
 I am a PhD student in Mathematics at [Imperial College London](https://www.imperial.ac.uk), supervised by [Prof. Kelly Zhang](https://kellywzhang.github.io) and co-supervised by [Prof. Andrew Duncan](https://www.ma.imperial.ac.uk/~aduncan/). I am broadly interested in statistics and machine learning motivated by real-world problems, currently in healthcare and, during my master's, in manufacturing.
 
-Before joining Imperial, I earned an MSc in Applied Statistics from the [University of Michigan, Ann Arbor](https://lsa.umich.edu/stats) and a BSc in Mathematics from [National Tsing Hua University](https://www.math.nthu.edu.tw/index.php). I have also worked with Dr. Ming-Chung Chang at the [Institute of Statistical Science, Academia Sinica](https://www.stat.sinica.edu.tw/eng/).
+Before joining Imperial, I earned an MSc in Applied Statistics from the [University of Michigan, Ann Arbor](https://lsa.umich.edu/stats) and a BSc in Mathematics from [National Tsing Hua University](https://www.math.nthu.edu.tw/index.php). I have also worked with [Dr. Ming-Chung Chang](https://sites.google.com/view/mcchang) at the [Institute of Statistical Science, Academia Sinica](https://www.stat.sinica.edu.tw/eng/) as a part-time research assistant, a full-time research assistant and a visiting scholar.
 
 ## Research
 
